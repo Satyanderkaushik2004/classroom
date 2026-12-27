@@ -6,7 +6,7 @@ uvicorn[standard]>=0.29.0
 python-multipart>=0.0.9      # for file upload support
 
 # ── Database ──────────────────────────────────────────────────────
-sqlalchemy>=2.0.29           # async ORM
+sqlalchemy[asyncio]>=2.0.29  # async ORM (asyncio extra installs greenlet)
 asyncpg>=0.29.0              # async PostgreSQL driver (used by SQLAlchemy)
 alembic>=1.13.1              # database migrations
 
